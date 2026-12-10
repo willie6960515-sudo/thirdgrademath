@@ -1,0 +1,20 @@
+/* v05: one shared, readable army page; fixed-height content with explicit pagination. */
+body #app .formation-banner :is(strong,b,span){color:#493151!important;opacity:1!important}
+body[data-fusion-page="barracks"] #app{display:flex;flex-direction:column;gap:8px;overflow:hidden}
+body #app .legion-cards5{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));flex:1;min-height:0;gap:14px;margin:0!important}
+body #app .legion-card5{display:flex;flex-direction:column;gap:6px;min-height:0;padding:12px!important;overflow:hidden;border:2px solid var(--rank5,#c5accd)}
+body #app .legion-card5 :is(h2,p){margin:0!important;flex:none;font-size:clamp(14px,1.45vw,22px)!important;line-height:1.4!important}
+body #app .legion-card5 small{font-size:13px!important;color:#594560!important}
+body #app .legion-card5 button{min-height:38px;padding:5px;flex:none}
+.legion-portrait5{position:relative;min-height:60px;flex:1;display:flex;justify-content:center;overflow:hidden}
+.legion-portrait5 img{height:100%;max-height:100%;max-width:100%;object-fit:contain;min-height:0;position:absolute;filter:drop-shadow(0 0 8px var(--rank5,#c5accd))}
+.legion-portrait5>span{position:absolute;right:10px;top:4px;font-size:30px;color:#805018;background:#fff5e5;border-radius:50%}
+.tier-1{--rank5:#b16b93}.tier-2{--rank5:#9e6ab8}.tier-3{--rank5:#449c9b}.tier-4{--rank5:#467bc0}.tier-5{--rank5:#c0983f}.tier-6{--rank5:#bc4e76}
+.legion-pager5{display:flex;justify-content:center;align-items:center;gap:16px;flex:none}.legion-pager5 button{min-height:36px}
+body #app .legion-cards5~.campaign-note{font-size:13px!important;line-height:1.45!important;margin:0;padding:7px!important;flex:none}
+body #app :is(.fixed-loot,.possible-loot,.campaign-reward,.formation-banner,.barracks-switch2) :is(b,strong,span,small){opacity:1!important;color:#493151!important}
+.grade-dots2{white-space:pre-line!important;line-height:1.35!important;font-size:clamp(22px,2.4vw,38px)!important}
+body #app .arena-stem4:has(.grade-dots2){line-height:1.3!important}
+@media(max-height:760px){body #app .legion-card5 :is(h2,p){font-size:15px!important}.legion-card5 small{font-size:12px!important}.legion-card5 button{min-height:34px!important}.grade-dots2{font-size:23px!important;line-height:1.1!important}}
+
+body #app .home-caption{background:#102335e8!important;border-radius:10px;padding:8px!important}body #app .home-caption :is(small,p,span,strong){color:#fff!important;text-shadow:none!important}
